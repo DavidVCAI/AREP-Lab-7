@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AREP Web Framework</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>AREP Web Framework</h1>
+        <p>Welcome to the microframework web server.</p>
+
+        <h2>REST Services</h2>
+        <ul>
+            <li><a href="/App/pi">GET /App/pi</a> - Returns the value of PI</li>
+            <li><a href="/App/euler">GET /App/euler</a> - Returns the value of Euler's number</li>
+            <li><a href="/App/hello?name=Pedro">GET /App/hello?name=Pedro</a> - Greets by name</li>
+        </ul>
+
+        <h2>Try it</h2>
+        <input type="text" id="nameInput" placeholder="Enter your name">
+        <button onclick="greet()">Greet</button>
+        <p id="result"></p>
+    </div>
+    <script src="/js/app.js"></script>
+</body>
+</html>
